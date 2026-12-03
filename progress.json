@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:59:29.678Z",
+  "generated_at": "2026-12-03T17:19:28.448Z",
   "items": {
     "math:30": {
       "kind": "math",
@@ -55,6 +55,19 @@
       "path": "problems/1058-random-train-validation-test-split-with-shuffling",
       "first_solved_at": "2026-12-03T10:59:27.432Z",
       "last_pushed_at": "2026-12-03T10:59:27.432Z",
+      "language": "python",
+      "lines": 21
+    },
+    "problem:16": {
+      "kind": "problem",
+      "id": "16",
+      "title": "Feature Scaling Implementation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/16",
+      "path": "problems/0016-feature-scaling-implementation",
+      "first_solved_at": "2026-12-03T17:19:27.177Z",
+      "last_pushed_at": "2026-12-03T17:19:27.177Z",
       "language": "python",
       "lines": 21
     }
