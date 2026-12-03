@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 0 problems · 0 labs · 4 math · 0 intuition
+**5** solved · 1 problems · 0 labs · 4 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://ruchita17697.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-12-03 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 
 ## Math
 
